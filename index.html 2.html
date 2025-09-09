@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elysium Fashion | Modern Elegance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .heading-font {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Header -->
+    <header class="bg-black text-white sticky top-0 z-50 shadow-lg">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="heading-font text-2xl font-bold text-gold">Elysium</h1>
+            <ul class="hidden md:flex space-x-8">
+                <li><a href="#home" class="hover:text-gold transition-colors">Home</a></li>
+                <li><a href="#new-arrivals" class="hover:text-gold transition-colors">New Arrivals</a></li>
+                <li><a href="#best-sellers" class="hover:text-gold transition-colors">Best Sellers</a></li>
+                <li><a href="#about" class="hover:text-gold transition-colors">About</a></li>
+                <li><a href="#contact" class="hover:text-gold transition-colors">Contact</a></li>
+            </ul>
+            <button class="md:hidden focus:outline-none" id="menu-toggle">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </nav>
+        <div class="hidden md:hidden" id="mobile-menu">
+            <ul class="px-6 py-4 bg-black">
+                <li><a href="#home" class="block py-2 hover:text-gold transition-colors">Home</a></li>
+                <li><a href="#new-arrivals" class="block py-2 hover:text-gold transition-colors">New Arrivals</a></li>
+                <li><a href="#best-sellers" class="block py-2 hover:text-gold transition-colors">Best Sellers</a></li>
+                <li><a href="#about" class="block py-2 hover:text-gold transition-colors">About</a></li>
+                <li><a href="#contact" class="block py-2 hover:text-gold transition-colors">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen bg-cover bg-center flex items-center justify-center" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/001c7257-1eea-49f6-9bb2-7200f12b8325.png');">
+        <div class="text-center text-white px-6">
+            <h2 class="heading-font text-5xl md:text-7xl font-bold mb-4 text-gold">Discover Elegance</h2>
+            <p class="text-xl md:text-2xl mb-8">Exclusive collections crafted for the modern connoisseur.</p>
+            <a href="#new-arrivals" class="inline-block bg-gold text-black px-8 py-3 rounded-full hover:bg-white transition-colors">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section id="new-arrivals" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="heading-font text-4xl font-bold text-center mb-12 text-black">New Arrivals</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white shadow-md rounded-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6d737ba6-720f-478a-bcbf-9244daf941ab.png" alt="Elegant black silk blouse with gold stitching, draped on a white mannequin in a luxury studio lighting setup" class="w-full h-64 object-cover" onerror="this.style.display='none';" />
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-semibold mb-2">Silk Blouse</h3>
+                        <p class="text-gray-600 mb-4">Luxurious black silk with intricate golden accents.</p>
+                        <span class="text-gold font-bold">$89.99</span>
+                    </div>
+                </div>
+                <div class="bg-white shadow-md rounded-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c66907f1-49ca-4ad3-a5e3-374363241ccd.png" alt="Tailored white wool blazer hanging on a minimalist hanger against a luxurious marble backdrop in a high-end boutique" class="w-full h-64 object-cover" onerror="this.style.display='none';" />
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-semibold mb-2">Wool Blazer</h3>
+                        <p class="text-gray-600 mb-4">Priscilla for modern sophistication.</p>
+                        <span class="text-gold font-bold">$129.99</span>
+                    </div>
+                </div>
+                <div class="bg-white shadow-md rounded-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/27f8da10-0452-4691-b4ce-0220a2cc1813.png" alt="High-waisted gold-accented trousers folded neatly on a sleek black shelf in an upscale fashion store" class="w-full h-64 object-cover" onerror="this.style.display='none';" />
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-semibold mb-2">Evening Trousers</h3>
+                        <p class="text-gray-600 mb-4">Chic cut with golden embellishments.</p>
+                        <span class="text-gold font-bold">$79.99</span>
+                    </div>
+                </div>
+                <div class="bg-white shadow-md rounded-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/cbaa169a-4f94-4027-9a59-18c558ada5da.png" alt="Oversized cashmere knit sweater in creamy white tones displayed on a vintage style rack with soft lighting" class="w-full h-64 object-cover" onerror="this.style.display='none';" />
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-semibold mb-2">Cashmere Sweater</h3>
+                        <p class="text-gray-600 mb-4">Ultra-soft and timeless design.</p>
+                        <span class="text-gold font-bold">$149.99</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section id="best-sellers" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="heading-font text-4xl font-bold text-center mb-12 text-black">Best Sellers</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 shadow-md rounded-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/203b71ff-4a28-4a27-aa9d-091bac33d2cf.png" alt="Sleek black leather jacket with subtle gold zippers, styled on a mannequin in a contemporary urban loft setting" class="w-full h-80 object-cover" onerror="this.style.display='none';" />
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-semibold mb-2">Leather Jacket</h3>
+                        <p class="text-gray-600 mb-4">Iconic style with premium leather.</p>
+                        <span class="text-gold font-bold">$199.99</span>
+                    </div>
+                </div>
+                <div class="bg-gray-50 shadow-md rounded-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8cf23e53-c972-499e-8527-0ce53396275a.png" alt="Flowy white maxi dress with gold belt cinched at the waist, modeled in a garden with natural sunlight" class="w-full h-80 object-cover" onerror="this.style.display='none';" />
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-semibold mb-2">Maxi Dress</h3>
+                        <p class="text-gray-600 mb-4">Elegant and versatile silhouette.</p>
+                        <span class="text-gold font-bold">$109.99</span>
+                    </div>
+                </div>
+                <div class="bg-gray-50 shadow-md rounded-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1f2ab583-31d2-4a3f-be7c-041b650f722f.png" alt="Minimalist black slingback heels with gold heel tips, photographed on a polished parquet floor in a luxury showroom" class="w-full h-80 object-cover" onerror="this.style.display='none';" />
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-semibold mb-2">Slingback Heels</h3>
+                        <p class="text-gray-600 mb-4">Refined craftsmanship for everyday luxury.</p>
+                        <span class="text-gold font-bold">$159.99</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About the Brand -->
+    <section id="about" class="py-20 bg-black text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="heading-font text-4xl font-bold mb-12 text-gold">About Elysium</h2>
+            <p class="text-lg mb-8 max-w-3xl mx-auto">Elysium Fashion is dedicated to crafting timeless pieces that blend minimalist design with luxurious materials. Inspired by the elegance of modern sensibilities and the heritage of haute couture, each collection tells a story of sophistication and individuality.</p>
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/583c94ee-9eb9-4d15-98cf-6e750fc01fde.png" alt="Serene fashion atelier workspace with sketchbooks, white fabrics draped on mannequins, and golden accents illuminating the room in a peaceful artistic environment" class="w-full max-w-4xl mx-auto rounded-lg" onerror="this.style.display='none';" />
+        </div>
+    </section>
+
+    <!-- Contact Us -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="heading-font text-4xl font-bold text-center mb-12 text-black">Contact Us</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Get in Touch</h3>
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+                            <input type="text" id="name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-gold focus:ring-gold">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                            <input type="email" id="email" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-gold focus:ring-gold">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                            <textarea id="message" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-gold focus:ring-gold"></textarea>
+                        </div>
+                        <button type="submit" class="bg-gold text-black px-6 py-3 rounded-full hover:bg-black hover:text-gold transition-colors">Send Message</button>
+                    </form>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Visit Our Store</h3>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c8397630-f63d-482f-9aaa-3ab49941736e.png" alt="Exterior view of a sleek modern boutique with glass facade, gold signage, and elegant window displays showcasing luxury fashion items" class="w-full rounded-lg" onerror="this.style.display='none';" />
+                    <div class="mt-6">
+                        <p class="text-gray-600"><strong>Address:</strong> 123 Elegance Avenue, Fashion District, NYC</p>
+                        <p class="text-gray-600"><strong>Phone:</strong> (555) 123-4567</p>
+                        <p class="text-gray-600"><strong>Email:</strong> hello@elysiumfashion.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>© 2023 Elysium Fashion. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Form submission (simple alert for demo)
+        const form = document.querySelector('form');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We\'ll get back to you soon.');
+        });
+    </script>
+</body>
+</html>
+</content>
+</create_file>
